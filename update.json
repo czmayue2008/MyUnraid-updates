@@ -1,9 +1,9 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "build": 1,
-  "publishedAt": "2026-12-01T13:23:00Z",
-  "notes": "## 新增\n- **检测更新**：更多 → 更新，支持手动检查与启动自动检查（可关闭）\n- **更新卡片**：更新内容 + 立即升级（Release 页 / 下载 IPA / 复制链接）+ 跳过此版本\n- **容器日志实时流**\n\n## 修复\n- 概览刷新时卡片闪烁\n- 共享文件夹用量显示为 0\n\n## 安装\n未签名包，下载后用 Sideloadly 覆盖安装，配置与 API Key 保留。",
-  "ipa_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/download/v1.1.7/MyUnraid-1.1.7-unsigned.ipa",
-  "release_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/tag/v1.1.7",
+  "publishedAt": "2026-12-01T14:03:00Z",
+  "notes": "## 新增\n- 虚拟机「开机自启动」开关\n\n## 改进\n- 「Pro 能力」文案改为「高级功能」\n- 设置页版本号读取真实包版本\n- 容器列表对尚未采集到统计的运行中容器显示「CPU —」\n\n## 修复\n- 容器日志重复追加最后一条\n- 设置页服务器行分隔线\n- 概览页刷新闪烁",
+  "ipa_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/download/v1.1.8/MyUnraid-1.1.8-unsigned.ipa",
+  "release_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/tag/v1.1.8",
   "min_os": "17.0"
 }
