@@ -1,0 +1,9 @@
+{
+  "version": "1.1.6",
+  "build": 1,
+  "publishedAt": "2026-12-01T13:08:00Z",
+  "notes": "## 新增\n- **检测更新**：可在「更多 → 更新」手动检查，也可在启动时自动检查\n- **容器日志实时流**：详情页进入，支持暂停/复制/清空\n\n## 修复\n- 概览页刷新时卡片闪烁\n- 共享文件夹用量显示为 0 的问题\n\n## 说明\n- 未签名包，下载后请用 Sideloadly 覆盖安装，配置与 API Key 会保留",
+  "ipa_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/download/v1.1.6/MyUnraid-1.1.6-unsigned.ipa",
+  "release_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/tag/v1.1.6",
+  "min_os": "17.0"
+}
