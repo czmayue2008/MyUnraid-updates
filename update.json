@@ -1,9 +1,9 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "build": 1,
-  "publishedAt": "2026-12-01T14:03:00Z",
-  "notes": "## 新增\n- 虚拟机「开机自启动」开关\n\n## 改进\n- 「Pro 能力」文案改为「高级功能」\n- 设置页版本号读取真实包版本\n- 容器列表对尚未采集到统计的运行中容器显示「CPU —」\n\n## 修复\n- 容器日志重复追加最后一条\n- 设置页服务器行分隔线\n- 概览页刷新闪烁",
-  "ipa_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/download/v1.1.8/MyUnraid-1.1.8-unsigned.ipa",
-  "release_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/tag/v1.1.8",
+  "publishedAt": "2026-12-02T11:59:00Z",
+  "notes": "## 界面\n- 设置页、容器详情、VM 详情改为自绘卡片分组，行间分隔线稳定显示\n- 设置页版本号读取真实包版本\n\n## 修复\n- 概览页刷新闪烁\n- 容器日志重复追加最后一条\n- 容器统计未采集到时显示「CPU —」并说明原因\n\n## 安装\n未签名包，下载后用 Sideloadly 覆盖安装。",
+  "ipa_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/download/v1.1.9/MyUnraid-1.1.9-unsigned.ipa",
+  "release_url": "https://github.com/czmayue2008/MyUnraid-updates/releases/tag/v1.1.9",
   "min_os": "17.0"
 }
